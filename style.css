@@ -1,0 +1,26 @@
+body {
+  font-family: Garamond;
+  background-color: #f2f6ff;
+  margin: 40px;
+  font-size: 18px;
+}
+
+.title {
+  color: navy;
+  font-size: 32px;
+}
+
+.name {
+  color: green;
+  font-size: 18px;
+}
+
+.hobby {
+  color: purple;
+  font-size: 22px;
+}
+
+.music {
+  color: deeppink;
+  font-size: 20px;
+}
