@@ -1,26 +1,21 @@
 body {
-  font-family: Garamond;
-  background-color: #f2f6ff;
-  margin: 40px;
-  font-size: 18px;
-}
-
-.title {
-  color: navy;
-  font-size: 32px;
+    background-color: rgb(188, 255, 188);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
 }
 
 .name {
-  color: green;
-  font-size: 18px;
+    font-size: 35px;
+    padding-bottom: 10px;
 }
 
-.hobby {
-  color: purple;
-  font-size: 22px;
+.details {
+    font-size: 22px;
 }
 
-.music {
-  color: deeppink;
-  font-size: 20px;
+.details-link {
+    font-size: 18px;
+    color: rgb(166, 0, 255);
+    text-decoration: none;
 }
