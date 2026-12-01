@@ -5,17 +5,26 @@ body {
     padding: 20px;
 }
 
+.title {
+    font-size: 42px;
+}
+
 .name {
     font-size: 35px;
     padding-bottom: 10px;
 }
 
-.details {
+.hobby,
+.movie,
+.music {
     font-size: 22px;
 }
 
-.details-link {
-    font-size: 18px;
+a {
     color: rgb(166, 0, 255);
     text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
 }
