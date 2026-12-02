@@ -19,5 +19,15 @@ details {
 
 hobby, movie, music {
     padding-top: 25px;
+<<<<<<< HEAD
     display: block;
+=======
+    display : block;
+>>>>>>> 96f81d9 (To xml)
+}
+
+url {
+    display: block;
+    color: blue;
+    text-decoration: underline;
 }
