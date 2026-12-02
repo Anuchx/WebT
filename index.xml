@@ -1,22 +1,22 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Personal Information</title>
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
 
-  <link rel="stylesheet" href="style.css">
-</head>
+<about>
+    <name>Anucha Suwannatsiri</name>
 
-<body>
-  <h1 class="title">Personal Information</h1>
+    <details>
+        <hobby>Hobby: Playing games</hobby>
 
-  <p class="name">Name: Anucha Suwannatsiri</p>
-  <p class="hobby">Hobby: Playing games</p>
-  <p class="movie">Movie:
-    <a href="https://www.imdb.com/title/tt16311594?ref_ext_viaplay" target="_blank" rel="noopener noreferrer">F1</a>
-  </p>
-  <p class="music">Music:
-    <a href="https://youtu.be/ekzHIouo8Q4?si=oYqJ6bLSm_fgUZOP" target="_blank" rel="noopener noreferrer">When I Was Your Man</a>
-  </p>
-</body>
-</html>
+        <movie>
+            Movie:
+            <link>F1</link>
+            <url>https://www.imdb.com/title/tt16311594?ref_ext_viaplay</url>
+        </movie>
+
+        <music>
+            Music:
+            <link>When I Was Your Man</link>
+            <url>https://youtu.be/ekzHIouo8Q4?si=oYqJ6bLSm_fgUZOP</url>
+        </music>
+    </details>
+</about>
