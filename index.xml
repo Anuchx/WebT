@@ -1,22 +1,36 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="style.css"?>
 
-<about>
+<about xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
     <name>Anucha Suwannatsiri</name>
 
     <details>
+
         <hobby>Hobby: Playing games</hobby>
 
         <movie>
             Movie:
-            <link>F1</link>
-            <url>https://www.imdb.com/title/tt16311594?ref_ext_viaplay</url>
+            <xhtml:a href="https://www.imdb.com/title/tt16311594?ref_ext_viaplay">
+                F1
+            </xhtml:a>
         </movie>
 
         <music>
             Music:
-            <link>When I Was Your Man</link>
-            <url>https://youtu.be/ekzHIouo8Q4?si=oYqJ6bLSm_fgUZOP</url>
+            <xhtml:a href="https://youtu.be/ekzHIouo8Q4?si=oYqJ6bLSm_fgUZOP">
+                When I Was Your Man
+            </xhtml:a>
         </music>
+
+        <back>
+            <xhtml:a class="back-link"
+                href="https://pavich7.github.io/SoftDev2-Webpages/company/">
+                Back
+            </xhtml:a>
+        </back>
+
     </details>
+
 </about>

@@ -1,4 +1,8 @@
+
+@namespace xhtml url("http://www.w3.org/1999/xhtml");
+
 about {
+    display: block;
     background-color: rgb(188, 255, 188);
     font-family: Arial, sans-serif;
     text-align: center;
@@ -6,28 +10,28 @@ about {
 }
 
 name {
+    display: block;
     font-size: 35px;
     padding-bottom: 10px;
     font-weight: bold;
 }
 
 details {
+    display: block;
     font-size: 18px;
     color: rgb(166, 0, 255);
-    text-decoration: none;
 }
 
-hobby, movie, music {
+hobby, movie, music, back {
+    display: block;
     padding-top: 25px;
-<<<<<<< HEAD
-    display: block;
-=======
-    display : block;
->>>>>>> 96f81d9 (To xml)
 }
 
-url {
-    display: block;
+xhtml|a {
     color: blue;
     text-decoration: underline;
+}
+
+xhtml|a.back-link {
+    text-decoration: none;
 }
