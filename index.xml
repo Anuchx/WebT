@@ -7,30 +7,21 @@
     <name>Anucha Suwannatsiri</name>
 
     <details>
-
         <hobby>Hobby: Playing games</hobby>
 
         <movie>
             Movie:
-            <xhtml:a href="https://www.imdb.com/title/tt16311594?ref_ext_viaplay">
-                F1
-            </xhtml:a>
+            <xhtml:a href="https://www.imdb.com/title/tt16311594?ref_ext_viaplay">F1</xhtml:a>
         </movie>
 
         <music>
             Music:
-            <xhtml:a href="https://youtu.be/ekzHIouo8Q4?si=oYqJ6bLSm_fgUZOP">
-                When I Was Your Man
-            </xhtml:a>
+            <xhtml:a href="https://youtu.be/ekzHIouo8Q4?si=oYqJ6bLSm_fgUZOP">When I Was Your Man</xhtml:a>
         </music>
 
         <back>
-            <xhtml:a class="back-link"
-                href="https://pavich7.github.io/SoftDev2-Webpages/company/">
-                Back
-            </xhtml:a>
+            <xhtml:a class="back-link" href="https://pavich7.github.io/SoftDev2-Webpages/company/">Back</xhtml:a>
         </back>
-
     </details>
 
 </about>
